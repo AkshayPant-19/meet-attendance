@@ -3,7 +3,15 @@
 All notable changes to **Web Attendance** are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
-## [1.3.2] — 2026-12-08
+## [1.3.3] — 2026-12-08
+
+Fix dashboard sync network error on Firefox.
+
+### Fixed
+
+- Added https://dicemeet-attendance.vercel.app/* to manifest host permissions so the extension can POST to the preset dashboard from meeting pages (Firefox requires host permission for cross-origin extension fetch).
+
+ — 2026-12-08
 
 Preset server URL and version bump for Firefox update.
 

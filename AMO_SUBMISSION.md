@@ -1,4 +1,4 @@
-ï»¿# AMO submission text
+# AMO submission text
 
 Copy the relevant block into the addons.mozilla.org submission form.
 Replace every `<...>` placeholder before submitting.
@@ -8,7 +8,7 @@ Replace every `<...>` placeholder before submitting.
 Paste into **"Version notes"** on the upload/version step.
 
 ```text
-Web Attendance 1.3.2 (Manifest V2) â€” preset server URL + branding
+Web Attendance 1.3.3 (Manifest V2) — sync fix + preset server URL
 
 NEW
 - Preset the default Server URL to https://dicemeet-attendance.vercel.app in the extension popup and in-meeting sync settings (users can still change it).
@@ -17,6 +17,7 @@ NEW
 FIXED / IMPROVED
 - Dashboard sync stays on the same session (create-or-update by clientKey/sessionId) so repeated/5-minute auto-syncs do not create duplicate session rows.
 - Homepage points to the install page: https://dicemeet-attendance.vercel.app/install
+- Added host permission for https://dicemeet-attendance.vercel.app/* so dashboard sync works from meeting pages (fixes Firefox NetworkError on sync).
 
 FEATURES
 - Live attendance inside Google Meet, Zoom (web), Microsoft Teams, Cisco Webex and Whereby, plus a generic fallback for other in-browser meeting tools.
@@ -62,7 +63,7 @@ PERMISSIONS / DATA
 - No analytics, tracking or third-party requests. Data is sent only to the server URL the user configures. personallyIdentifyingInfo is declared for that optional sync.
 
 CONTACT
-<YOUR_EMAIL> â€” happy to answer any questions during review.
+<YOUR_EMAIL> — happy to answer any questions during review.
 ```
 
 ## Before you submit

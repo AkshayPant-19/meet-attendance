@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Web Attendance",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Runs inside your online class (Google Meet, Zoom, Teams, Webex), reads the participant list, marks attendance, and auto-syncs sessions to your web dashboard.",
   "permissions": [
     "storage",
@@ -12,7 +12,8 @@
     "https://teams.live.com/*",
     "https://*.webex.com/*",
     "https://whereby.com/*",
-    "https://*.whereby.com/*"
+    "https://*.whereby.com/*",
+    "https://dicemeet-attendance.vercel.app/*"
   ],
   "content_scripts": [
     {
