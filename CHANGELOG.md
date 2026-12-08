@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **Google Meet Attendance** are documented here.
+All notable changes to **Web Attendance** are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
 ## [1.3.0] — 2026-10-15

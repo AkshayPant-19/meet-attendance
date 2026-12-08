@@ -1,5 +1,5 @@
 /**
- * Deep test suite for Google Meet Attendance core logic.
+ * Deep test suite for Web Attendance core logic.
  * Run with:  node tests/run.js
  */
 'use strict';

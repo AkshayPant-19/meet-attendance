@@ -557,7 +557,7 @@
 
   function copyDebugReport() {
     const report = buildDebugReport();
-    console.log('[Meet Attendance] DEBUG REPORT\n' + report);
+    console.log('[Web Attendance] DEBUG REPORT\n' + report);
     try {
       navigator.clipboard.writeText(report).then(
         () => { els.status.textContent = 'Debug report copied — paste it back to me.'; },
@@ -1090,7 +1090,7 @@
         #meet-attendance-widget .ma-check input { width: auto; margin: 0; accent-color: var(--ma-primary); }
       </style>
       <div class="ma-header" id="ma-header">
-        <span class="ma-title"><span class="ma-dot"></span><span id="ma-app-title">Meet Attendance</span></span>
+        <span class="ma-title"><span class="ma-dot"></span><span id="ma-app-title">Web Attendance</span></span>
         <span class="ma-actions">
           <button class="ma-theme" id="ma-theme" title="Switch dark / light theme">Dark</button>
           <button class="ma-toggle" id="ma-toggle">+ Open</button>
@@ -1215,7 +1215,7 @@
         e.stopPropagation();
         const visible = host.style.display !== 'none';
         host.style.display = visible ? 'none' : '';
-        console.log('[Meet Attendance] Ctrl+M pressed, panel now', host.style.display === 'none' ? 'hidden' : 'visible');
+        console.log('[Web Attendance] Ctrl+M pressed, panel now', host.style.display === 'none' ? 'hidden' : 'visible');
         if (!visible) {
           if (monitoring) scan();
           render();
@@ -1261,7 +1261,7 @@
   })();
 
   async function boot() {
-    console.log('[Meet Attendance] content script loaded on', location.href, '— platform:', PLATFORM_ID);
+    console.log('[Web Attendance] content script loaded on', location.href, '— platform:', PLATFORM_ID);
     window.__meetAttendanceDebug = buildDebugReport;
     await Promise.all([loadTheme(), loadAutoSync()]);
     buildWidget();
@@ -1272,7 +1272,7 @@
     // Flush any pending session when the user leaves / closes the meeting tab.
     window.addEventListener('pagehide', flushSync);
     window.addEventListener('beforeunload', flushSync);
-    console.log('[Meet Attendance] widget built, press Ctrl+M to show it');
+    console.log('[Web Attendance] widget built, press Ctrl+M to show it');
   }
 
   boot();

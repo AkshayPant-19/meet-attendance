@@ -1,4 +1,4 @@
-# Google Meet Attendance - Windows Installer
+# Web Attendance - Windows Installer
 # Downloads all extension files from the GitHub repo into a local
 # "meet-attendance" folder, ready to load unpacked in Chrome.
 $ErrorActionPreference = 'Stop'
@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 $zip  = Join-Path $env:TEMP 'meet-attendance.zip'
 $dest = Join-Path (Get-Location) 'meet-attendance'
 
-Write-Host '== Google Meet Attendance Installer =='
+Write-Host '== Web Attendance Installer =='
 Write-Host 'Downloading files from GitHub...'
 Invoke-WebRequest -Uri 'https://github.com/AkshayPant-19/meet-attendance/archive/refs/heads/main.zip' -OutFile $zip
 

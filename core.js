@@ -1,5 +1,5 @@
 /**
- * Google Meet Attendance — shared core logic.
+ * Web Attendance — shared core logic.
  * Plain UMD module so the same code runs in the Chrome content script
  * (<script> in the manifest) and in Node for automated testing.
  */

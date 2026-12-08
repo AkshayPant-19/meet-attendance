@@ -1,4 +1,4 @@
-# Meet Attendance
+# Web Attendance
 
 A Chrome extension that runs **inside** your online class (Google Meet, Zoom, Microsoft Teams, Cisco Webex, Whereby and more), reads the live participant list, and automatically marks each student from your roster as **Present** or **Absent**.
 
@@ -182,7 +182,7 @@ scans). Run it after any change to `core.js`. Current: 35 checks / 0 failures.
 ## Project structure
 
 ```
-meet attendance/
+web-attendance/ (extension source folder)
 ├── manifest.json          # Chrome extension config (Manifest V3) + supported hosts
 ├── default-students.js    # Default roster (edit this)
 ├── core.js                # Shared matching/extraction logic + platform registry (also used by tests)
@@ -203,7 +203,7 @@ meet attendance/
 **The panel doesn't appear when I press Ctrl+M**
 1. Reload the extension card on `chrome://extensions`.
 2. Open the Meet tab **fresh** (or press F5) — content scripts don't inject into tabs that were open before the extension loaded.
-3. Press F12 → Console and confirm you see `[Meet Attendance] content script loaded on ...`. If you don't, the extension isn't injected.
+3. Press F12 → Console and confirm you see `[Web Attendance] content script loaded on ...`. If you don't, the extension isn't injected.
 
 **Some participants aren't detected**
 - One of the biggest offenders: **off-layout participants**. When a meeting has more people than fit on the video grid, Meet only keeps everyone's names in the page while the **People panel is open** — so **open the People panel yourself** (People icon, or **More options → People**) and keep it open. The extension tries to re-open it if it closes, but manual is most reliable.

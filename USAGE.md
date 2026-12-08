@@ -1,4 +1,4 @@
-# How to Use — Meet Attendance
+# How to Use — Web Attendance
 
 A step-by-step guide for **Google Meet, Zoom (web), Microsoft Teams, Cisco Webex
 and Whereby**. Read the **Important** box first — the extension will mis-count
@@ -24,8 +24,8 @@ if you skip it.
 1. Open `chrome://extensions` in Google Chrome (or Edge / Brave).
 2. Turn on **Developer mode** (top-right toggle).
 3. Click **Load unpacked** and select the folder that contains `manifest.json`
-   (the `meet attendance` folder).
-4. The extension card **Meet Attendance** appears. Pin it if you like
+   (the `Web Attendance` folder).
+4. The extension card **Web Attendance** appears. Pin it if you like
    (puzzle-piece icon → pin).
 
 > After editing any file, click the **reload** (circular arrow) button on the
@@ -175,7 +175,7 @@ the dashboard — you won't get a new row each time. Turn it off with the
 1. Reload the extension card on `chrome://extensions`.
 2. Refresh the meeting tab — content scripts don't inject into tabs opened before
    the extension loaded.
-3. Press F12 → Console and confirm `[Meet Attendance] content script loaded on ...`.
+3. Press F12 → Console and confirm `[Web Attendance] content script loaded on ...`.
 
 **Some participants aren't detected**
 - The most common cause is a **closed Participants/People panel**. Open it
