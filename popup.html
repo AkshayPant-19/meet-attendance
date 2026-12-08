@@ -24,19 +24,14 @@
     <button id="save">Save list</button>
 
     <hr />
-    <h2>Server sync (optional)</h2>
-    <label for="server">Server URL</label>
-    <input id="server" type="url" placeholder="https://your-app.vercel.app" list="server-presets" />
-    <datalist id="server-presets">
-      <option value="https://dicemeet-attendance.vercel.app"></option>
-    </datalist>
+    <h2>Dashboard sync (optional)</h2>
     <label for="token">API token</label>
     <input id="token" type="text" placeholder="ma_..." spellcheck="false" />
     <label style="display:flex;align-items:center;gap:6px;margin-top:10px;font-weight:normal;">
       <input id="auto" type="checkbox" style="width:auto;" checked /> Auto-sync every 5 minutes
     </label>
     <button id="save-settings">Save settings</button>
-    <div class="note">Create a token on your dashboard's <b>Sync API</b> page, paste it here, then use <b>Sync to server</b> inside a meeting.</div>
+    <div class="note">Create a token on your dashboard's <b>Sync API</b> page, paste it here, then use <b>Sync to server</b> inside a meeting. (Server: <code>dicemeet-attendance.vercel.app</code>)</div>
 
     <div class="note">Open an online class (Google Meet, Zoom, Teams or Webex) &ndash; a &quot;Web Attendance&quot; panel will appear. Press <b>Ctrl+M</b> to show it and open the app's <b>Participants</b> panel.</div>
     <div id="status"></div>

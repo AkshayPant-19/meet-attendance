@@ -717,13 +717,13 @@
   async function updateSyncHint() {
     if (!els.syncHint) return;
     const { url, token } = await getSyncSettings();
-    if (!url || !token) {
-      els.syncHint.textContent = 'Not connected — set the server URL + token in the extension popup.';
+    if (!token) {
+      els.syncHint.textContent = 'Not connected — paste your API token in the extension popup.';
       return;
     }
     const c = await getSyncCount();
     els.syncHint.textContent =
-      'Connected to ' + url +
+      'Connected to dashboard' +
       (autoSyncEnabled ? ' · auto-sync every 5 min' : '') +
       (c.synced ? ' · ' + c.synced + ' syncs' : '');
   }
@@ -752,8 +752,8 @@
   async function syncSession(opts) {
     opts = opts || {};
     const { url, token } = await getSyncSettings();
-    if (!url || !token) {
-      if (!opts.silent) setStatus('Set the server URL and API token in the extension popup, then try again.');
+    if (!token) {
+      if (!opts.silent) setStatus('Set your API token in the extension popup, then try again.');
       return;
     }
     if (syncing) return;
@@ -803,7 +803,7 @@
         setStatus('Sync failed (' + res.status + '): ' + (body.error || 'unknown error'));
       }
     } catch (e) {
-      if (!opts.auto) setStatus('Sync failed: ' + (e && e.message ? e.message : e) + ' — check the server URL.');
+      if (!opts.auto) setStatus('Sync failed: ' + (e && e.message ? e.message : e) + ' — check your connection or API token.');
     } finally {
       syncing = false;
       if (els.syncBtn) els.syncBtn.disabled = false;

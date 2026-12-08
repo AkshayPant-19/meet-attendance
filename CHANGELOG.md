@@ -3,7 +3,16 @@
 All notable changes to **Web Attendance** are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
-## [1.3.3] — 2026-12-08
+## [1.3.4] — 2026-12-08
+
+Simplify sync setup.
+
+### Changed
+
+- Extension popup now asks only for the **API token**; the server URL is preset to https://dicemeet-attendance.vercel.app automatically.
+- Updated in-panel sync messages to match.
+
+ — 2026-12-08
 
 Fix dashboard sync network error on Firefox.
 
