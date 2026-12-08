@@ -3,7 +3,23 @@
 All notable changes to **Web Attendance** are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
-## [1.3.0] â€” 2026-10-15
+## [1.3.2] — 2026-12-08
+
+Preset server URL and version bump for Firefox update.
+
+### Added
+
+- **Preset Server URL** — the extension popup and in-meeting sync default to
+  https://dicemeet-attendance.vercel.app (editable), so users only need to
+  paste an API token.
+
+### Changed
+
+- Manifest version bumped to **1.3.2** (Firefox AMO update).
+- homepage_url points to the install page.
+- Product branding aligned to **Web Attendance**.
+
+ â€” 2026-10-15
 
 Auto-sync that keeps updating the same session.
 

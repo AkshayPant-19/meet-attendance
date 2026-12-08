@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Web Attendance",
-  "version": "0.1",
+  "version": "1.3.2",
   "description": "Runs inside your online class (Google Meet, Zoom, Teams, Webex), reads the participant list, marks attendance, and auto-syncs sessions to your web dashboard.",
   "permissions": [
     "storage",
@@ -34,7 +34,7 @@
     "default_title": "Web Attendance",
     "default_popup": "popup.html"
   },
-  "homepage_url": "https://dicemeet-attendance.vercel.app/firefox",
+  "homepage_url": "https://dicemeet-attendance.vercel.app/install",
   "browser_specific_settings": {
     "gecko": {
       "id": "meet-attendance@akshaypant.dev",

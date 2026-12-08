@@ -1,4 +1,4 @@
-# AMO submission text
+﻿# AMO submission text
 
 Copy the relevant block into the addons.mozilla.org submission form.
 Replace every `<...>` placeholder before submitting.
@@ -8,14 +8,17 @@ Replace every `<...>` placeholder before submitting.
 Paste into **"Version notes"** on the upload/version step.
 
 ```text
-Firefox release — Web Attendance 1.3.0 (Manifest V2)
+Web Attendance 1.3.2 (Manifest V2) — preset server URL + branding
 
-NEW FOR FIREFOX
-- Added Firefox support: converted to Manifest V2, added browser_specific_settings.gecko with the add-on ID (meet-attendance@akshaypant.dev) and strict_min_version 109.0.
-- Added the required data_collection_permissions declaration. It declares personallyIdentifyingInfo because the opt-in dashboard sync transmits the roster and attendance data the user chooses to sync.
-- Added homepage_url pointing to the companion dashboard.
+NEW
+- Preset the default Server URL to https://dicemeet-attendance.vercel.app in the extension popup and in-meeting sync settings (users can still change it).
+- Renamed product branding to "Web Attendance" across the extension UI and panel.
 
-FEATURES (parity with the Chrome build)
+FIXED / IMPROVED
+- Dashboard sync stays on the same session (create-or-update by clientKey/sessionId) so repeated/5-minute auto-syncs do not create duplicate session rows.
+- Homepage points to the install page: https://dicemeet-attendance.vercel.app/install
+
+FEATURES
 - Live attendance inside Google Meet, Zoom (web), Microsoft Teams, Cisco Webex and Whereby, plus a generic fallback for other in-browser meeting tools.
 - Ctrl+M floating panel, editable roster, fuzzy name matching, join/leave timestamps, 5-minute attendance log, CSV export, debug report and dark/light theme.
 - Optional, opt-in sync to the user's own dashboard via Server URL + API token. Auto-sync runs every 5 minutes and updates the same session; a final sync runs on leave.
@@ -48,10 +51,10 @@ The optional "Sync to server" feature requires a free account on the companion d
 The account is a dedicated reviewer account and will stay active for the duration of the review.
 
 HOW TO TEST
-1. Open the extension popup (toolbar icon), paste a student roster and click Save.
+1. Open the extension popup (toolbar icon), paste a student roster and click Save. The Server URL is prefilled to https://dicemeet-attendance.vercel.app (can be changed).
 2. Open a supported meeting URL (for example https://meet.google.com) and press Ctrl+M. The attendance panel appears.
 3. Participant detection requires the meeting app's People/Participants panel to be open. Without a live class, you can still verify the panel UI, roster editing, theme switch, CSV export, session reset and debug report.
-4. Optional sync: log in with the test account, open Dashboard -> Sync, create an API token, paste the site URL and token into the extension popup, then use "Sync to server" while monitoring. Sync only runs during a meeting.
+4. Optional sync: log in with the test account, open Dashboard -> Sync, create an API token, paste the site URL (prefilled) and token into the extension popup, then use "Sync to server" while monitoring. Sync only runs during a meeting.
 
 PERMISSIONS / DATA
 - storage: saves the roster, settings and attendance locally in the browser.
