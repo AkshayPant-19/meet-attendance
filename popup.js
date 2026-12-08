@@ -2,6 +2,7 @@ const STUDENTS_KEY = 'meet_attendance_students';
 const SYNC_URL_KEY = 'meet_attendance_sync_url';
 const SYNC_TOKEN_KEY = 'meet_attendance_sync_token';
 const SYNC_AUTO_KEY = 'meet_attendance_sync_auto';
+const DEFAULT_SYNC_URL = 'https://dicemeet-attendance.vercel.app';
 
 const box = document.getElementById('students');
 const saveBtn = document.getElementById('save');
@@ -16,7 +17,7 @@ async function load() {
   const stored = (data[STUDENTS_KEY] || []).map((s) => String(s).trim()).filter(Boolean);
   const defaults = (window.MEET_ATTENDANCE_DEFAULT_STUDENTS || []).slice();
   box.value = (stored.length ? stored : defaults).join('\n');
-  serverInput.value = data[SYNC_URL_KEY] || '';
+  serverInput.value = data[SYNC_URL_KEY] || DEFAULT_SYNC_URL;
   tokenInput.value = data[SYNC_TOKEN_KEY] || '';
   autoInput.checked = data[SYNC_AUTO_KEY] !== false;
   status.textContent = box.value.split('\n').filter((s) => s.trim()).length + ' students loaded';

@@ -26,7 +26,10 @@
     <hr />
     <h2>Server sync (optional)</h2>
     <label for="server">Server URL</label>
-    <input id="server" type="url" placeholder="https://your-app.vercel.app" />
+    <input id="server" type="url" placeholder="https://your-app.vercel.app" list="server-presets" />
+    <datalist id="server-presets">
+      <option value="https://dicemeet-attendance.vercel.app"></option>
+    </datalist>
     <label for="token">API token</label>
     <input id="token" type="text" placeholder="ma_..." spellcheck="false" />
     <label style="display:flex;align-items:center;gap:6px;margin-top:10px;font-weight:normal;">
