@@ -10,6 +10,7 @@
   const SYNC_COUNT_KEY = 'meet_attendance_sync_count';
   const SYNC_AUTO_KEY = 'meet_attendance_sync_auto';
   const SYNC_CURRENT_KEY = 'meet_attendance_sync_current';
+  const DEFAULT_SYNC_URL = 'https://dicemeet-attendance.vercel.app';
   const AUTO_SYNC_MS = 300000;
 
   if (window.__meetAttendanceLoaded) return;
@@ -694,7 +695,7 @@
   async function getSyncSettings() {
     const data = await chromeGet([SYNC_URL_KEY, SYNC_TOKEN_KEY]);
     return {
-      url: String(data[SYNC_URL_KEY] || '').trim().replace(/\/+$/, ''),
+      url: String(data[SYNC_URL_KEY] || DEFAULT_SYNC_URL).trim().replace(/\/+$/, ''),
       token: String(data[SYNC_TOKEN_KEY] || '').trim(),
     };
   }
