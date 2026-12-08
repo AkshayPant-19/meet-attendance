@@ -3,7 +3,7 @@
 All notable changes to **Web Attendance** are documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
-## [1.3.4] — 2026-12-08
+## [1.3.5] — 2026-12-08
 
 Simplify sync setup.
 

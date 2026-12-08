@@ -693,9 +693,9 @@
   }
 
   async function getSyncSettings() {
-    const data = await chromeGet([SYNC_URL_KEY, SYNC_TOKEN_KEY]);
+    const data = await chromeGet([SYNC_TOKEN_KEY]);
     return {
-      url: String(data[SYNC_URL_KEY] || DEFAULT_SYNC_URL).trim().replace(/\/+$/, ''),
+      url: DEFAULT_SYNC_URL,
       token: String(data[SYNC_TOKEN_KEY] || '').trim(),
     };
   }
